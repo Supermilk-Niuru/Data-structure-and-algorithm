@@ -6,13 +6,11 @@ CGraph::CGraph(){
     y = 0;
     color = "Black";
 }
-// 参数构造函数
 CGraph::CGraph(int id, double x, double y, string color){
     this->id = id;
     this->x = x;
     this->y = y;
     this->color = color;
 }
-// 虚析构函数
 CGraph::~CGraph(){
 }
