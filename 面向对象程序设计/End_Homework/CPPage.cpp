@@ -52,7 +52,7 @@ void CPPage::Show() const{
         graphs[i]->Show();
         CRect* rect = dynamic_cast<CRect*>(graphs[i]);
         if (rect != nullptr){
-            cout << "CPPage直接访问矩形文本:" << rect->text << endl;
+            cout << "CPPage访问:" << rect->text << endl;
         }
     }
     cout << endl;
