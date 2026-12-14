@@ -39,7 +39,6 @@ CRect& CRect::operator=(const CRect& other){
 // 析构函数
 CRect::~CRect(){
     delete[] text;
-    // cout << "CRect 析构函数被调用" << endl;
 }
 // 显示矩形信息
 void CRect::ShowMsg() const{

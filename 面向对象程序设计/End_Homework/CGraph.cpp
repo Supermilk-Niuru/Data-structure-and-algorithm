@@ -15,5 +15,4 @@ CGraph::CGraph(int id, double x, double y, string color){
 }
 // 虚析构函数
 CGraph::~CGraph(){
-    // cout << "CGraph 析构函数被调用" << endl;
 }

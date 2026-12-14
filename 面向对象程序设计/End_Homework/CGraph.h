@@ -8,6 +8,7 @@ class CGraph{
         int id;          // 编号
         double x, y;     // 位置
         string color;    // 颜色
+         friend class CPPDoc;
     public:
         CGraph();
         // 参数构造函数

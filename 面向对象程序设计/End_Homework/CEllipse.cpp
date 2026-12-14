@@ -21,7 +21,6 @@ CEllipse& CEllipse::operator=(const CEllipse& other){
     return *this;
 }
 CEllipse::~CEllipse(){
-    // cout << "CEllipse 析构函数被调用" << endl;
 }
 // 显示
 void CEllipse::Show() const{

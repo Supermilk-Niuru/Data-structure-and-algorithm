@@ -6,6 +6,7 @@ class CEllipse : virtual public CGraph{
     private:
         double a;    // 椭圆长半轴
         double b;    // 椭圆短半轴
+        friend class CPPDoc;
     public:
         CEllipse();
         // 参数构造函数

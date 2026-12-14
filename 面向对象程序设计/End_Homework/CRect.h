@@ -11,6 +11,8 @@ class CRect : virtual public CGraph{
         char* text;      // 矩形内部文本
         // 为文本分配独立内存
         void CopyText(const char* str);
+        friend class CPPage;
+        friend class CPPDoc;
     public:
         CRect();
         // 参数构造函数
